@@ -1,0 +1,11 @@
+{
+	"key.category.anti-kostka.main": "Anti-Kostka",
+	"key.anti-kostka.save": "Save inventory",
+	"key.anti-kostka.restore": "Restore inventory",
+	"message.anti-kostka.saved": "Inventory saved",
+	"message.anti-kostka.save_failed": "Could not save inventory",
+	"message.anti-kostka.nothing_saved": "Save your inventory first",
+	"message.anti-kostka.load_failed": "Could not read the saved layout",
+	"message.anti-kostka.restored": "Inventory restored",
+	"message.anti-kostka.restored_partly": "Partly restored, slots left: %s"
+}

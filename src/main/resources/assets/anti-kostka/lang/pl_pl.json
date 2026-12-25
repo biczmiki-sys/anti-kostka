@@ -1,0 +1,11 @@
+{
+	"key.category.anti-kostka.main": "Anti-Kostka",
+	"key.anti-kostka.save": "Zapisz ekwipunek",
+	"key.anti-kostka.restore": "Przywróć ekwipunek",
+	"message.anti-kostka.saved": "Zapisano ekwipunek",
+	"message.anti-kostka.save_failed": "Nie udało się zapisać ekwipunku",
+	"message.anti-kostka.nothing_saved": "Najpierw zapisz ekwipunek",
+	"message.anti-kostka.load_failed": "Nie udało się odczytać zapisu",
+	"message.anti-kostka.restored": "Przywrócono ekwipunek",
+	"message.anti-kostka.restored_partly": "Przywrócono częściowo, nie ułożono slotów: %s"
+}
